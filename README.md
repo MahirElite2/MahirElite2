@@ -34,16 +34,21 @@ Hello! I'm **Mahir Elite2**, a passionate Web Developer and Digital Creator from
 
 ## 🛠️ Skills & Technologies
 
-| Technology | Skills |
-|---|---|
-| HTML5 | Web Structure |
-| CSS3 | Web Design |
-| JavaScript | Programming |
-| Node.js | Backend Basics |
-| Express.js | Backend Basics |
-| Python | Programming |
-| Git & GitHub | Version Control |
-| SQL | Database Learning |
+## 🛠️ Languages & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,git,github,vscode" />
+</p>
+
+## 🎨 Creative Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+</p>
 
 ---
 
