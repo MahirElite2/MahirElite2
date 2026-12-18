@@ -81,10 +81,27 @@ Personal projects and professional portfolio.
 
 ## 📫 Connect With Me
 
-- GitHub: [@MahirElite2](https://github.com/MahirElite2)
-- Email: mahirelit2@gmail.com
-- Website: MahirElite2.com
-- YouTube: [@mahirelit2](https://youtube.com/@mahirelit2)
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/MahirElite2">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://youtube.com/@mahirelit2">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:mahirelit2@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Code • Create • Innovate • Inspire</b>
+</p>
 
 ---
 
