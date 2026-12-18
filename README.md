@@ -1,6 +1,12 @@
 
 <div align="center">
 
+![Mahir Elite2 Banner](https://capsule-render.vercel.app/api?type=waving&color=0:003b2f,100:00c896&height=220&section=header&text=Mahir%20Elite2&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Professional%20Digital%20Creator%20%7C%20Web%20Developer&descAlignY=60&descSize=18)
+
+</div>
+
+<div align="center">
+
 # 👋 Hi, I'm Mahir Elite2
 
 ### 🚀 Professional Digital Creator | Web Developer | Trading Analyst
